@@ -1,39 +1,63 @@
-# SecureOps - Landing Page 🛡️
+# 📱 Nexus Lab | Assistência Especializada
 
-Esta é a página de apresentação do **SecureOps**, um sistema que desenvolvi para resolver a bagunça que costuma ser o controle de estoque e ordens de serviço em empresas de segurança eletrônica.
-
-A ideia aqui foi criar uma interface que passe confiança para o cliente, mas que também mostre que o software é técnico e direto ao ponto.
+Uma Landing Page de alta performance desenvolvida para serviços premium de reparo de iPhones. O projeto utiliza animações 3D avançadas e manipulação de DOM para criar uma experiência imersiva de "reparo virtual" enquanto o usuário navega pela página.
 
 ---
 
-## 🚀 O que tem na página?
+## ✨ Funcionalidades
 
-A landing page foi estruturada para levar o usuário direto ao que interessa, sem enrolação:
-
-* **Hero:** Um resumo rápido do que o sistema faz e o botão de ação principal.
-* **Problema x Solução:** Explico como o SecureOps acaba com a "cegueira técnica" (perder itens de estoque ou não saber onde os técnicos estão).
-* **Cards de Funções:** Destaque para o painel de controle, gestão de O.S. e o inventário em tempo real.
-* **Stack:** Uma lista limpa das tecnologias que usei no desenvolvimento.
-
----
-
-## 🛠️ Tecnologias e Escolhas
-
-Não usei frameworks pesados para a landing page. Foquei no básico bem feito para garantir que o carregamento seja instantâneo:
-
-* **Frontend:** HTML5, CSS3 (com Grid e Variáveis) e JavaScript puro (Vanilla).
-* **Estilo:** Dark mode focado em legibilidade.
-* **Fontes:** *Plus Jakarta Sans* para a interface e *JetBrains Mono* para números e dados técnicos (para dar aquele visual de terminal).
-* **Backend:** PHP para a estrutura do sistema.
+* **Efeito Intro Glitch:** Ao carregar, o dispositivo simula uma falha de hardware com tremores e flashes de luz.
+* **Narrativa via Scroll:** O iPhone 3D reage ao movimento de rolagem, passando por fases de:
+    1.  **Diagnóstico:** Análise de hardware com barra de progresso.
+    2.  **Verificação:** Checkpoint de integridade do sistema.
+    3.  **Restauração:** Transição final para a tela de bloqueio funcional.
+* **Relógio em Tempo Real:** A tela final do dispositivo exibe a hora e data exatas do sistema do usuário.
+* **Interatividade com Mouse:** O celular inclina-se levemente seguindo a posição do cursor (Desktop).
+* **Totalmente Responsivo:** Layout adaptativo que alterna entre uma experiência cinematográfica no Desktop e uma navegação vertical otimizada no Mobile usando `gsap.matchMedia`.
 
 ---
 
-## 🔗 Links Úteis
+## 🛠️ Tecnologias Utilizadas
 
-- **Repositório do Sistema:** [github.com/DeryckDeLucca/secureops](https://github.com/DeryckDeLucca/secureops)
-- **Desenvolvido por:** [Deryck De Lucca](https://github.com/DeryckDeLucca)
+* **HTML5 / CSS3:** Estrutura e estilização com variáveis modernas e `clamp()` para tipografia fluida.
+* **JavaScript (ES6+):** Lógica de controle e relógio dinâmico.
+* **GSAP (GreenSock Animation Platform):**
+    * `ScrollTrigger`: Para vincular o progresso da animação ao scroll.
+    * `MatchMedia`: Para garantir que as animações 3D não quebrem em telas pequenas.
+* **Phosphor Icons:** Biblioteca de ícones minimalistas.
+* **Google Fonts:** Fontes *Plus Jakarta Sans* e *JetBrains Mono*.
 
 ---
-<p align="center">
-  <em>SecureOps: O controle total da sua operação técnica começa aqui.</em>
-</p>
+
+## 📐 Estrutura de Design
+
+A página foi construída sob o conceito de **Dark Mode Premium**, utilizando:
+* **Background:** Gradientes radiais sutis em tons de `#08080a`.
+* **Destaque:** Azul neon (`#00a3ff`) para elementos de tecnologia e call-to-action.
+* **Glassmorphism:** Cards com desfoque de fundo (`backdrop-filter: blur`) e bordas translúcidas.
+
+---
+
+## 🚀 Como Executar o Projeto
+
+1.  Clone este repositório ou copie o código do arquivo `index.html`.
+2.  Como o projeto utiliza CDNs para as bibliotecas (GSAP, Phosphor), certifique-se de estar conectado à internet.
+3.  Abra o arquivo `index.html` em qualquer navegador moderno.
+
+---
+
+## 📱 Visualização Mobile
+
+Em dispositivos móveis, a experiência é simplificada para priorizar a leitura:
+* O celular permanece centralizado.
+* As animações de transição lateral são desativadas automaticamente.
+* O texto é reposicionado para evitar sobreposição, garantindo 100% de usabilidade.
+
+---
+
+## 📄 Licença
+
+Este projeto é para fins de portfólio e demonstração técnica. Sinta-se à vontade para usar como base para seus próprios projetos de animação GSAP.
+
+---
+**Desenvolvido por Deryck de Lucca** 🛠️
